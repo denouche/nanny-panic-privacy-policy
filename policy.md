@@ -1,6 +1,6 @@
 **PRIVACY POLICY — NANNY PANIC**
 
-*Last updated: December 9, 2026* · [Version française plus bas](#politique-de-confidentialité--nanny-panic)
+*Last updated: December 9, 2026* · Version française plus bas
 
 Nanny Panic is a free game with ads. This privacy policy explains what data is used when you play, by whom, and how you can control it.
 
