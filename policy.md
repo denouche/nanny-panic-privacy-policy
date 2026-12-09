@@ -50,38 +50,38 @@ If you have any questions about this privacy policy, contact us at nannypanic@le
 
 *Dernière mise à jour : 9 décembre 2026*
 
-Nanny Panic est un jeu gratuit avec des publicités. Cette politique de confidentialité explique quelles données sont utilisées quand tu joues, par qui, et comment tu peux les contrôler.
+Nanny Panic est un jeu gratuit avec des publicités. Cette politique de confidentialité explique quelles données sont utilisées quand vous jouez, par qui, et comment vous pouvez les contrôler.
 
-**Données gardées sur ton appareil**
+**Données gardées sur votre appareil**
 
-Ta progression (argent, équipement, nuits jouées, records, objectifs) et tes réglages (vibrations, choix de consentement) sont enregistrés uniquement sur ton appareil. Ils ne nous sont jamais envoyés. Désinstaller le jeu ou effacer ses données dans les paramètres du téléphone les supprime.
+Votre progression (argent, équipement, nuits jouées, records, objectifs) et vos réglages (vibrations, choix de consentement) sont enregistrés uniquement sur votre appareil. Ils ne nous sont jamais envoyés. Désinstaller le jeu ou effacer ses données dans les paramètres du téléphone les supprime.
 
 Le jeu n'a ni compte, ni mesure d'audience, ni rapport de plantage.
 
 **Publicité : Google AdMob**
 
-Le jeu affiche des publicités avec Google AdMob, un service de Google. La vidéo récompensée « Doubler la paie » est facultative : c'est toi qui choisis de la regarder. Pour afficher et mesurer les publicités et lutter contre la fraude, le SDK Google Mobile Ads intégré au jeu peut collecter :
+Le jeu affiche des publicités avec Google AdMob, un service de Google. La vidéo récompensée « Doubler la paie » est facultative : c'est vous qui choisissez de la regarder. Pour afficher et mesurer les publicités et lutter contre la fraude, le SDK Google Mobile Ads intégré au jeu peut collecter :
 
-*   l'identifiant publicitaire de ton appareil ;
-*   ton adresse IP ;
-*   des informations sur ton appareil et le jeu (modèle, version du système, langue, version de l'app) ;
-*   tes interactions avec les publicités (publicités affichées, clics, vidéos regardées jusqu'au bout).
+*   l'identifiant publicitaire de votre appareil ;
+*   votre adresse IP ;
+*   des informations sur votre appareil et le jeu (modèle, version du système, langue, version de l'app) ;
+*   vos interactions avec les publicités (publicités affichées, clics, vidéos regardées jusqu'au bout).
 
-Si tu y consens, ces données peuvent aussi servir à t'afficher des publicités personnalisées. Google peut les traiter en dehors de l'Espace économique européen.
+Si vous y consentez, ces données peuvent aussi servir à vous afficher des publicités personnalisées. Google peut les traiter en dehors de l'Espace économique européen.
 
-**Ton consentement**
+**Votre consentement**
 
-Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le message de consentement de Google te demande ton choix au premier lancement du jeu, avant toute demande de publicité. Tu peux changer d'avis à tout moment depuis l'écran de paramètres du jeu (« Confidentialité »). Sans ton consentement, Google n'affiche que des publicités limitées, non personnalisées, et la vidéo récompensée peut être indisponible.
+Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le message de consentement de Google vous demande votre choix au premier lancement du jeu, avant toute demande de publicité. Vous pouvez changer d'avis à tout moment depuis l'écran de paramètres du jeu (« Confidentialité »). Sans votre consentement, Google n'affiche que des publicités limitées, non personnalisées, et la vidéo récompensée peut être indisponible.
 
-Tu peux aussi réinitialiser ou supprimer ton identifiant publicitaire dans les paramètres du téléphone (Confidentialité > Annonces).
+Vous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres du téléphone (Confidentialité > Annonces).
 
 **Enfants**
 
 Nanny Panic ne s'adresse pas aux enfants de moins de 13 ans.
 
-**Tes droits**
+**Vos droits**
 
-Nous ne détenons aucune donnée personnelle te concernant : les données utilisées pour la publicité sont traitées par Google. Selon le RGPD, tu as le droit d'accéder à tes données, de les rectifier, de les supprimer, de t'opposer à leur utilisation et de retirer ton consentement ; tu peux exercer ces droits auprès de Google, ou nous contacter et nous t'aiderons. Tu peux aussi déposer une réclamation auprès de la CNIL.
+Nous ne détenons aucune donnée personnelle vous concernant : les données utilisées pour la publicité sont traitées par Google. Selon le RGPD, vous avez le droit d'accéder à vos données, de les rectifier, de les supprimer, de vous opposer à leur utilisation et de retirer votre consentement ; vous pouvez exercer ces droits auprès de Google, ou nous contacter et nous vous aiderons. Vous pouvez aussi déposer une réclamation auprès de la CNIL.
 
 **Politiques de confidentialité des services tiers**
 
@@ -90,4 +90,4 @@ Nous ne détenons aucune donnée personnelle te concernant : les données utilis
 
 **Contact**
 
-Pour toute question sur cette politique de confidentialité, écris-nous à nannypanic@leveugle.net.
+Pour toute question sur cette politique de confidentialité, écrivez-nous à nannypanic@leveugle.net.
