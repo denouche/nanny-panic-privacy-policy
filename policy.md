@@ -1,6 +1,6 @@
 **PRIVACY POLICY — NANNY PANIC**
 
-*Last updated: December 9, 2026* · Version française plus bas
+*Last updated: December 10, 2026* · Version française plus bas
 
 Nanny Panic is a free game with ads. This privacy policy explains what data is used when you play, by whom, and how you can control it.
 
@@ -19,7 +19,7 @@ The game shows ads with Google AdMob, a service of Google. The rewarded video «
 *   information about your device and the game (model, system version, language, app version);
 *   your interactions with ads (ads shown, clicks, videos watched to the end).
 
-If you consent, this data may also be used to show you personalized ads. Google may process it outside the European Economic Area.
+If you consent, this data may also be used to show you personalized ads. Google may share it with its advertising partners, whose list you can see in the consent message (« List of partners » / « Liste des partenaires »). Google and these partners may process it outside the European Economic Area.
 
 **Your consent**
 
@@ -33,7 +33,7 @@ Nanny Panic is not directed at children under 13.
 
 **Your rights**
 
-We do not hold any personal data about you: the data used for ads is processed by Google. Under the GDPR, you have the right to access, correct and delete your data, to object to its use and to withdraw your consent; you can exercise these rights with Google, or contact us and we will help. You can also lodge a complaint with your data protection authority (in France, the CNIL).
+We do not hold any personal data about you: the data used for ads is processed by Google and its advertising partners. Under the GDPR, you have the right to access, correct and delete your data, to object to its use and to withdraw your consent; you can exercise these rights with Google and these partners, for example from the consent message, or contact us and we will help. You can also lodge a complaint with your data protection authority (in France, the CNIL).
 
 **Third-party privacy policies**
 
@@ -48,7 +48,7 @@ If you have any questions about this privacy policy, contact us at nannypanic@le
 
 **POLITIQUE DE CONFIDENTIALITÉ — NANNY PANIC**
 
-*Dernière mise à jour : 9 décembre 2026*
+*Dernière mise à jour : 10 décembre 2026*
 
 Nanny Panic est un jeu gratuit avec des publicités. Cette politique de confidentialité explique quelles données sont utilisées quand vous jouez, par qui, et comment vous pouvez les contrôler.
 
@@ -67,7 +67,7 @@ Le jeu affiche des publicités avec Google AdMob, un service de Google. La vidé
 *   des informations sur votre appareil et le jeu (modèle, version du système, langue, version de l'app) ;
 *   vos interactions avec les publicités (publicités affichées, clics, vidéos regardées jusqu'au bout).
 
-Si vous y consentez, ces données peuvent aussi servir à vous afficher des publicités personnalisées. Google peut les traiter en dehors de l'Espace économique européen.
+Si vous y consentez, ces données peuvent aussi servir à vous afficher des publicités personnalisées. Google peut les partager avec ses partenaires publicitaires, dont la liste est consultable dans le message de consentement (« Liste des partenaires »). Google et ces partenaires peuvent les traiter en dehors de l'Espace économique européen.
 
 **Votre consentement**
 
@@ -81,7 +81,7 @@ Nanny Panic ne s'adresse pas aux enfants de moins de 13 ans.
 
 **Vos droits**
 
-Nous ne détenons aucune donnée personnelle vous concernant : les données utilisées pour la publicité sont traitées par Google. Selon le RGPD, vous avez le droit d'accéder à vos données, de les rectifier, de les supprimer, de vous opposer à leur utilisation et de retirer votre consentement ; vous pouvez exercer ces droits auprès de Google, ou nous contacter et nous vous aiderons. Vous pouvez aussi déposer une réclamation auprès de la CNIL.
+Nous ne détenons aucune donnée personnelle vous concernant : les données utilisées pour la publicité sont traitées par Google et ses partenaires publicitaires. Selon le RGPD, vous avez le droit d'accéder à vos données, de les rectifier, de les supprimer, de vous opposer à leur utilisation et de retirer votre consentement ; vous pouvez exercer ces droits auprès de Google et de ces partenaires, par exemple depuis le message de consentement, ou nous contacter et nous vous aiderons. Vous pouvez aussi déposer une réclamation auprès de la CNIL.
 
 **Politiques de confidentialité des services tiers**
 
