@@ -8,7 +8,7 @@ Nanny Panic is a free game with ads. This privacy policy explains what data is u
 
 Your game progress (money, equipment, nights played, records, objectives) and your settings (vibrations, consent choices) are stored only on your device. They are never sent to us. Uninstalling the game or clearing its data in your phone's settings erases them.
 
-The game has no account, no analytics and no crash reporting.
+The game has no account, and no analytics or crash reporting of its own. The advertising SDK described below collects its own diagnostic data (including crash logs) to run and improve Google's ad service.
 
 **Advertising: Google AdMob**
 
@@ -17,7 +17,8 @@ The game shows ads with Google AdMob, a service of Google. The rewarded video «
 *   your device's advertising ID;
 *   your IP address;
 *   information about your device and the game (model, system version, language, app version);
-*   your interactions with ads (ads shown, clicks, videos watched to the end).
+*   your interactions with ads (ads shown, clicks, videos watched to the end);
+*   diagnostic data about the SDK itself (performance, crash logs).
 
 If you consent, this data may also be used to show you personalized ads. Google may share it with its advertising partners, whose list you can see in the consent message (« List of partners » / « Liste des partenaires »). Google and these partners may process it outside the European Economic Area.
 
@@ -56,7 +57,7 @@ Nanny Panic est un jeu gratuit avec des publicités. Cette politique de confiden
 
 Votre progression (argent, équipement, nuits jouées, records, objectifs) et vos réglages (vibrations, choix de consentement) sont enregistrés uniquement sur votre appareil. Ils ne nous sont jamais envoyés. Désinstaller le jeu ou effacer ses données dans les paramètres du téléphone les supprime.
 
-Le jeu n'a ni compte, ni mesure d'audience, ni rapport de plantage.
+Le jeu n'a pas de compte, ni mesure d'audience ou rapport de plantage qui lui soient propres. Le SDK publicitaire décrit ci-dessous collecte ses propres données de diagnostic (dont des journaux de plantage) pour faire fonctionner et améliorer le service publicitaire de Google.
 
 **Publicité : Google AdMob**
 
@@ -65,7 +66,8 @@ Le jeu affiche des publicités avec Google AdMob, un service de Google. La vidé
 *   l'identifiant publicitaire de votre appareil ;
 *   votre adresse IP ;
 *   des informations sur votre appareil et le jeu (modèle, version du système, langue, version de l'app) ;
-*   vos interactions avec les publicités (publicités affichées, clics, vidéos regardées jusqu'au bout).
+*   vos interactions avec les publicités (publicités affichées, clics, vidéos regardées jusqu'au bout) ;
+*   des données de diagnostic sur le SDK lui-même (performances, journaux de plantage).
 
 Si vous y consentez, ces données peuvent aussi servir à vous afficher des publicités personnalisées. Google peut les partager avec ses partenaires publicitaires, dont la liste est consultable dans le message de consentement (« Liste des partenaires »). Google et ces partenaires peuvent les traiter en dehors de l'Espace économique européen.
 
