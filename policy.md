@@ -1,18 +1,20 @@
 **PRIVACY POLICY — NANNY PANIC**
 
-*Last updated: December 10, 2026* · Version française plus bas
+*Last updated: December 11, 2026* · Version française plus bas
 
-Nanny Panic is a free game with ads. This privacy policy explains what data is used when you play, by whom, and how you can control it.
+Nanny Panic is a free game with ads, on Android and iPhone. This privacy policy explains what data is used when you play, by whom, and how you can control it.
 
 **Data kept on your device**
 
 Your game progress (money, equipment, nights played, records, objectives) and your settings (vibrations, consent choices) are stored only on your device. They are never sent to us. Uninstalling the game or clearing its data in your phone's settings erases them.
 
+At the end of each night, the game takes a photo of the screen. It stays on your device: it is only shared or saved to your photos if you choose to, from the share button. On iPhone, saving it to your photos asks for your permission first.
+
 The game has no account, and no analytics or crash reporting of its own. The advertising SDK described below collects its own diagnostic data (including crash logs) to run and improve Google's ad service.
 
 **Advertising: Google AdMob**
 
-The game shows ads with Google AdMob, a service of Google. The rewarded video « Doubler la paie » is optional: you choose to watch it. To show and measure ads and to prevent fraud, the Google Mobile Ads SDK built into the game may collect:
+The game shows ads with Google AdMob, a service of Google. The rewarded videos (“Double your pay” after a night, “Call for help” during a rough night) are optional: you choose to watch them. To show and measure ads and to prevent fraud, the Google Mobile Ads SDK built into the game may collect:
 
 *   your device's advertising ID;
 *   your IP address;
@@ -24,9 +26,11 @@ If you consent, this data may also be used to show you personalized ads. Google 
 
 **Your consent**
 
-In the European Economic Area, the United Kingdom and Switzerland, Google's consent message asks for your choice when you first launch the game, before any ad is requested. You can change your choice at any time from the game's settings screen (« Confidentialité »). Without your consent, Google only shows limited, non-personalized ads, and the rewarded video may be unavailable.
+In the European Economic Area, the United Kingdom and Switzerland, Google's consent message asks for your choice when you first launch the game, before any ad is requested. You can change your choice at any time from the game's settings screen (“Privacy”). Without your consent, Google only shows limited, non-personalized ads, and the rewarded videos may be unavailable.
 
-You can also reset or delete your advertising ID in your phone's settings (Privacy > Ads).
+On iPhone, after this message, iOS asks whether the game may track you across other companies' apps and websites. If you refuse, your advertising ID is not used, and ads are still shown. You can change this choice at any time in Settings > Privacy & Security > Tracking.
+
+You can also reset or delete your advertising ID in your phone's settings: on Android, Settings > Privacy > Ads.
 
 **Children**
 
@@ -49,19 +53,21 @@ If you have any questions about this privacy policy, contact us at nannypanic@le
 
 **POLITIQUE DE CONFIDENTIALITÉ — NANNY PANIC**
 
-*Dernière mise à jour : 10 décembre 2026*
+*Dernière mise à jour : 11 décembre 2026*
 
-Nanny Panic est un jeu gratuit avec des publicités. Cette politique de confidentialité explique quelles données sont utilisées quand vous jouez, par qui, et comment vous pouvez les contrôler.
+Nanny Panic est un jeu gratuit avec des publicités, sur Android et iPhone. Cette politique de confidentialité explique quelles données sont utilisées quand vous jouez, par qui, et comment vous pouvez les contrôler.
 
 **Données gardées sur votre appareil**
 
 Votre progression (argent, équipement, nuits jouées, records, objectifs) et vos réglages (vibrations, choix de consentement) sont enregistrés uniquement sur votre appareil. Ils ne nous sont jamais envoyés. Désinstaller le jeu ou effacer ses données dans les paramètres du téléphone les supprime.
 
+À la fin de chaque nuit, le jeu prend une photo de l'écran. Elle reste sur votre appareil : elle n'est partagée ou enregistrée dans vos photos que si vous le choisissez, depuis le bouton de partage. Sur iPhone, l'enregistrer dans vos photos demande d'abord votre autorisation.
+
 Le jeu n'a pas de compte, ni mesure d'audience ou rapport de plantage qui lui soient propres. Le SDK publicitaire décrit ci-dessous collecte ses propres données de diagnostic (dont des journaux de plantage) pour faire fonctionner et améliorer le service publicitaire de Google.
 
 **Publicité : Google AdMob**
 
-Le jeu affiche des publicités avec Google AdMob, un service de Google. La vidéo récompensée « Doubler la paie » est facultative : c'est vous qui choisissez de la regarder. Pour afficher et mesurer les publicités et lutter contre la fraude, le SDK Google Mobile Ads intégré au jeu peut collecter :
+Le jeu affiche des publicités avec Google AdMob, un service de Google. Les vidéos récompensées (« Doubler la paie » après une nuit, « Appelle à l'aide » pendant une nuit difficile) sont facultatives : c'est vous qui choisissez de les regarder. Pour afficher et mesurer les publicités et lutter contre la fraude, le SDK Google Mobile Ads intégré au jeu peut collecter :
 
 *   l'identifiant publicitaire de votre appareil ;
 *   votre adresse IP ;
@@ -73,9 +79,11 @@ Si vous y consentez, ces données peuvent aussi servir à vous afficher des publ
 
 **Votre consentement**
 
-Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le message de consentement de Google vous demande votre choix au premier lancement du jeu, avant toute demande de publicité. Vous pouvez changer d'avis à tout moment depuis l'écran de paramètres du jeu (« Confidentialité »). Sans votre consentement, Google n'affiche que des publicités limitées, non personnalisées, et la vidéo récompensée peut être indisponible.
+Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le message de consentement de Google vous demande votre choix au premier lancement du jeu, avant toute demande de publicité. Vous pouvez changer d'avis à tout moment depuis l'écran de paramètres du jeu (« Confidentialité »). Sans votre consentement, Google n'affiche que des publicités limitées, non personnalisées, et les vidéos récompensées peuvent être indisponibles.
 
-Vous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres du téléphone (Confidentialité > Annonces).
+Sur iPhone, après ce message, iOS vous demande si le jeu peut suivre votre activité dans les apps et sites web d'autres sociétés. Si vous refusez, votre identifiant publicitaire n'est pas utilisé, et des publicités restent affichées. Vous pouvez changer ce choix à tout moment dans Réglages > Confidentialité et sécurité > Suivi.
+
+Vous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres du téléphone : sur Android, Paramètres > Confidentialité > Annonces.
 
 **Enfants**
 
