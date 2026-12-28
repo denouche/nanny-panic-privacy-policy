@@ -1,6 +1,6 @@
 **PRIVACY POLICY — NANNY PANIC**
 
-*Last updated: December 11, 2026* · Version française plus bas
+*Last updated: December 28, 2026* · Version française plus bas
 
 Nanny Panic is a free game with ads, on Android and iPhone. This privacy policy explains what data is used when you play, by whom, and how you can control it.
 
@@ -14,7 +14,7 @@ The game has no account, and no analytics or crash reporting of its own. The adv
 
 **Advertising: Google AdMob**
 
-The game shows ads with Google AdMob, a service of Google. The rewarded videos (“Double your pay” after a night, “Call for help” during a rough night) are optional: you choose to watch them. To show and measure ads and to prevent fraud, the Google Mobile Ads SDK built into the game may collect:
+The game shows ads with Google AdMob, a service of Google. The rewarded videos (“Double your pay” after a night, “Call for help” during a rough night) are optional: you choose to watch them. After a night, an ad to double your pay may also start by itself: the game announces it first, and you can decline it. To show and measure ads and to prevent fraud, the Google Mobile Ads SDK built into the game may collect:
 
 *   your device's advertising ID;
 *   your IP address;
@@ -53,7 +53,7 @@ If you have any questions about this privacy policy, contact us at nannypanic@le
 
 **POLITIQUE DE CONFIDENTIALITÉ — NANNY PANIC**
 
-*Dernière mise à jour : 11 décembre 2026*
+*Dernière mise à jour : 28 décembre 2026*
 
 Nanny Panic est un jeu gratuit avec des publicités, sur Android et iPhone. Cette politique de confidentialité explique quelles données sont utilisées quand vous jouez, par qui, et comment vous pouvez les contrôler.
 
@@ -67,7 +67,7 @@ Le jeu n'a pas de compte, ni mesure d'audience ou rapport de plantage qui lui so
 
 **Publicité : Google AdMob**
 
-Le jeu affiche des publicités avec Google AdMob, un service de Google. Les vidéos récompensées (« Doubler la paie » après une nuit, « Appelle à l'aide » pendant une nuit difficile) sont facultatives : c'est vous qui choisissez de les regarder. Pour afficher et mesurer les publicités et lutter contre la fraude, le SDK Google Mobile Ads intégré au jeu peut collecter :
+Le jeu affiche des publicités avec Google AdMob, un service de Google. Les vidéos récompensées (« Doubler la paie » après une nuit, « Appelle à l'aide » pendant une nuit difficile) sont facultatives : c'est vous qui choisissez de les regarder. Après une nuit, une publicité pour doubler votre paie peut aussi démarrer d'elle-même : le jeu l'annonce d'abord, et vous pouvez la refuser. Pour afficher et mesurer les publicités et lutter contre la fraude, le SDK Google Mobile Ads intégré au jeu peut collecter :
 
 *   l'identifiant publicitaire de votre appareil ;
 *   votre adresse IP ;
